@@ -10,7 +10,6 @@ const TR_ALPHABET = [
   'A','B','C','Ç','D','E','F','G','Ğ','H','I','İ','J','K','L','M','N','O','Ö','P','R','S','Ş','T','U','Ü','V','Y','Z'
 ]
 
-// Basit bir kelime havuzu (istersen API ya da daha büyük listeyle değiştir)
 const WORDS = [
   'BİLGİSAYAR','YAZILIM','MÜHENDİS','ALGORİTMA','VERİTABANI','MİKROSERVİS',
   'GELİŞTİRİCİ','ARAYÜZ','BULUT','BARKOD','ÖĞRENCİ','UYGULAMA','SUNUCU',
